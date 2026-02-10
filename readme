@@ -1,0 +1,70 @@
+# Health Insurance Cost Prediction using Machine Learning
+
+## 📌 Project Overview
+This project predicts the **health insurance cost (charges)** of an individual based on personal and lifestyle factors using **machine learning regression algorithms**.
+
+The goal is to compare different regression models and evaluate their performance using error metrics.
+
+---
+
+## 🎯 Problem Type
+**Regression Problem**
+
+**Reason:**  
+The target variable (`charges`) is a **continuous numerical value**, not a category.
+
+---
+
+## 📊 Dataset
+- **Source:** Kaggle  
+- **Dataset Name:** Insurance Dataset (`insurance.csv`)
+
+### Features:
+- `age` – Age of the person  
+- `sex` – Gender (male/female)  
+- `bmi` – Body Mass Index  
+- `children` – Number of dependents  
+- `smoker` – Smoking status (yes/no)  
+- `region` – Residential region  
+
+### Target:
+- `charges` – Health insurance cost
+
+---
+
+## ⚙️ Algorithms Used
+1. **Linear Regression**
+2. **Polynomial Regression**
+3. **Lasso Regression**
+
+---
+
+## 📐 Evaluation Metrics
+- **Mean Squared Error (MSE)**  
+- **Mean Absolute Error (MAE)**  
+
+These metrics help measure how close the predicted insurance cost is to the actual value.
+
+---
+
+## 🧠 Machine Learning Workflow
+1. Import libraries  
+2. Load dataset  
+3. Data preprocessing & encoding  
+4. Feature selection  
+5. Train-test split  
+6. Model training  
+7. Prediction  
+8. Model evaluation  
+
+---
+
+## 🧪 Libraries Used
+- Python
+- NumPy
+- Pandas
+- Scikit-learn
+
+---
+
+## 📁 Project Structure
